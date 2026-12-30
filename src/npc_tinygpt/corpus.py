@@ -16,8 +16,8 @@ if TYPE_CHECKING:
 DATA_IDS = [16, 55, 2591, 11339, 67098, 12, 236, 113, 271, 45, 1448, 500, 289]
 NEW_BOOKS = [14838, 120, 74, 215, 514, 84, 1661, 1342, 2701, 98, 46, 1400]
 DEFAULT_BOOK_IDS = DATA_IDS + NEW_BOOKS
-START_RE = re.compile(r"^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*\*\*\*\*\s*$", re.MULTILINE)
-END_RE = re.compile(r"^\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*\*\*\*\*\s*$", re.MULTILINE)
+START_RE = re.compile(r"^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*\*\*\*\s*$", re.MULTILINE)
+END_RE = re.compile(r"^\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*\*\*\*\s*$", re.MULTILINE)
 
 
 def strip_gutenberg(text: str, strict: bool = True) -> str:
