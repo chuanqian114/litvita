@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Experiments and large artifacts
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.log
+
+# Downloaded or generated data
+data/corpus/
+data/npc_demo/
+npc_demo_data/
+
+# Secrets and local cloud configuration
+.env
+.env.*
+*.pem
+*.key
+*AccessKey*
+*credentials*
+.alibabacloud/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
