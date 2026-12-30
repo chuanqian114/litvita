@@ -30,7 +30,7 @@ def first_token_metrics(model: Any, tasks: Sequence[dict[str, Any]], chars: Sequ
     return {
         "samples": len(tasks),
         "start_top1": hits,
-        "mean_start_rank": sum(ranks) / len(tasks),
-        "mean_expected_probability": sum(probabilities) / len(tasks),
+        "mean_start_rank": sum(ranks) / len(ranks),
+        "mean_expected_probability": sum(probabilities) / len(probabilities),
         "top1_characters": predictions,
     }
