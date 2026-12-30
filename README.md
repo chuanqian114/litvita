@@ -99,7 +99,7 @@ python -m pip check
 
 也可使用标准库运行同一组测试：`PYTHONPATH=src python -m unittest discover -s tests -v`。Windows PowerShell 可先设置 `$env:PYTHONPATH = 'src'`。
 
-CI 在 Python 3.11 和 3.12 上运行相同检查。没有 Torch 的环境会明确跳过 Torch 测试，跳过不计作通过。
+可以在 Python 3.11 和 3.12 上运行相同检查。没有 Torch 的环境会明确跳过 Torch 测试，跳过不计作通过。
 
 ## 源码结构
 
